@@ -23,7 +23,7 @@ cp .env.example .env
 docker compose up --build
 ```
 
-Откройте http://localhost:5173/register. Документация API: http://localhost:8000/docs. Миграция Alembic выполняется автоматически перед запуском backend. `.env` содержит только учебные значения; замените SECRET_KEY и пароль PostgreSQL перед реальным использованием.
+Откройте http://localhost:5173/register. Документация API: http://localhost:8000/docs. Миграция Alembic выполняется автоматически перед запуском backend.
 
 ## Проверка
 1. Зарегистрируйте `student` с паролем `Strong123!`. Появится сообщение об успехе. Повторная регистрация даст 409, слабый пароль — 422.
